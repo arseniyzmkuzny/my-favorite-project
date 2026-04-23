@@ -6,12 +6,11 @@ std::string model;
 int year;
 int horsepower;
 void printInfo() {
-std::cout <<"Марка:" << brand << std::endl;
-std::cout << "Модель:" << model << std::endl;
-std::cout << "Год выпуска:" << year <<std::endl;
-std::cout << "Мощность:" << horsepower << "л.с" << std::endl;
+    std::cout << brand << ", " << model << ", " << year << ", " << horsepower << " HP" << std::endl;
 }
-};
+
+
+
 double powerToKW (int hp) {
 return hp * 0.735;
 }
